@@ -10,7 +10,7 @@ To report a security problem, see [Found a security issue?](#found-a-security-is
 
 ## Pick something up
 
-Everything we want help with is in the issues. Comment on one before you start so we can assign it to you and nobody doubles up.
+Everything we want help with is in the issues. Comment on one before you start so we can assign it to you and nobody doubles up. If you have any cool ideas or features you may want to add please connect with us via Discord.
 
 ## Propose a change
 
