@@ -1,0 +1,1 @@
+CREATE INDEX "idx_transactions_user_id_status_created_at" ON "transactions" USING btree ("user_id","status","created_at");

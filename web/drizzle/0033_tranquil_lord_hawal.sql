@@ -1,0 +1,1 @@
+ALTER TABLE "users" ADD COLUMN "signup_grant_wei" numeric(78, 0);

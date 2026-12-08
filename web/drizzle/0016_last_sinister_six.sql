@@ -1,0 +1,1 @@
+ALTER TABLE "user_relationships" ADD CONSTRAINT "unique_follower_following" UNIQUE("follower_id","following_id");

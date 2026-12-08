@@ -1,0 +1,2 @@
+ALTER TABLE "platform_settings" ADD COLUMN "signup_grant_enabled" integer DEFAULT 0 NOT NULL;--> statement-breakpoint
+ALTER TABLE "platform_settings" ADD CONSTRAINT "signup_grant_enabled_check" CHECK ("platform_settings"."signup_grant_enabled" IN (0, 1));

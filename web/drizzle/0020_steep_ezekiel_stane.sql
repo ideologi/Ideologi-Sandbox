@@ -1,0 +1,1 @@
+CREATE INDEX "idx_hyperlogues_status" ON "hyperlogues" USING btree ("status");

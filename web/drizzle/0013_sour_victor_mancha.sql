@@ -1,0 +1,1 @@
+ALTER TABLE "evaluation_pairs" ADD COLUMN "iteration_number" integer;

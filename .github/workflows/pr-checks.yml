@@ -1,0 +1,80 @@
+name: PR Checks
+
+on:
+  pull_request:
+
+# No repository secrets are used here. This workflow runs untrusted pull request
+# code, so it must stay on `pull_request` (which gets a read-only token and no
+# access to secrets) and must never be switched to `pull_request_target`.
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-checks-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    # env.js validates configuration at import time and next.config.mjs imports
+    # it, so lint and typecheck need this to run without real values. Nothing
+    # here reaches the network or a database.
+    env:
+      SKIP_ENV_VALIDATION: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.5.0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.13.0
+          cache: pnpm
+          cache-dependency-path: web/pnpm-lock.yaml
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+  contracts:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: contracts
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      # The Merkle tests call ffi/*.ts through npx ts-node, so the helper
+      # packages must be installed. pnpm-lock.yaml here is a pnpm 8 lockfile.
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 8
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.13.0
+          cache: pnpm
+          cache-dependency-path: contracts/pnpm-lock.yaml
+
+      - run: pnpm install --frozen-lockfile
+
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: v1.10.1
+
+      - name: Build
+        run: forge build --sizes
+
+      - name: Test
+        run: forge test

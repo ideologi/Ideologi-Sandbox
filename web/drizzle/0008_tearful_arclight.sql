@@ -1,0 +1,1 @@
+ALTER TABLE "hyperlogues" ADD COLUMN "agency_fee_dispersed" boolean DEFAULT false;

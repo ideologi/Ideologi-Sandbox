@@ -1,0 +1,20 @@
+<svg id="icon_hyperlogues_a" data-name="icon_hyperlogues a" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_1480" data-name="Rectangle 1480" width="39" height="35" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Rectangle_1472" data-name="Rectangle 1472" fill="#fff" stroke="#707070" stroke-width="1" opacity="0">
+    <rect width="48" height="48" stroke="none"/>
+    <rect x="0.5" y="0.5" width="47" height="47" fill="none"/>
+  </g>
+  <g id="Group_2663" data-name="Group 2663" transform="translate(4.5 7)">
+    <g id="Group_2662" data-name="Group 2662" clip-path="url(#clip-path)">
+      <path id="Path_703" data-name="Path 703" d="M19.938,22.433H14.925a13.086,13.086,0,0,0-2-6.191c-1.657-3.293-3.33-5.084-1.411-9.966A8.489,8.489,0,0,1,19.55,1.01S5-2.087,4.279,13.089l-3.437,6a.686.686,0,0,0,.6,1.025H3.969l.1,5.161a2.184,2.184,0,0,0,2.27,1.756,33.46,33.46,0,0,0,3.56,0s1.91-.413,1.91,1.858v5.265h4.333" transform="translate(0.027 0.05)" fill="none" stroke="#292929" stroke-miterlimit="10" stroke-width="1.5"/>
+      <line id="Line_168" data-name="Line 168" x1="0.461" transform="translate(19.279 22.484)" fill="none" stroke="#000" stroke-miterlimit="10" stroke-width="1.5"/>
+      <line id="Line_169" data-name="Line 169" x2="4.684" transform="translate(17.398 29.598)" fill="none" stroke="#292929" stroke-miterlimit="10" stroke-width="1.5"/>
+      <line id="Line_170" data-name="Line 170" x2="8.794" transform="translate(15.466 26.003)" fill="none" stroke="#292929" stroke-miterlimit="10" stroke-width="1.5"/>
+      <path id="Path_704" data-name="Path 704" d="M18.38,22.433h5.013a13.086,13.086,0,0,1,2-6.191c1.657-3.293,3.33-5.084,1.411-9.966A8.489,8.489,0,0,0,18.767,1.01s14.55-3.1,15.272,12.079l3.437,6a.686.686,0,0,1-.6,1.025H34.349l-.1,5.161a2.184,2.184,0,0,1-2.27,1.756,33.461,33.461,0,0,1-3.56,0s-1.91-.413-1.91,1.858v5.265H22.173" transform="translate(0.656 0.05)" fill="none" stroke="#292929" stroke-miterlimit="10" stroke-width="1.5"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,1 @@
+ALTER TABLE "supported_tokens" ADD COLUMN "logo" varchar NOT NULL;

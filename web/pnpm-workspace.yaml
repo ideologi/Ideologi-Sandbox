@@ -1,0 +1,20 @@
+packages:
+  - "."
+
+allowBuilds:
+  '@parcel/watcher': true
+  '@reown/appkit': false
+  '@sentry/cli': false
+  bcrypt: true
+  bigint-buffer: true
+  bufferutil: true
+  es5-ext: true
+  esbuild: true
+  keccak: true
+  sharp: true
+  unrs-resolver: false
+  utf-8-validate: true
+
+overrides:
+  '@types/react': 19.0.12
+  '@types/react-dom': 19.0.4

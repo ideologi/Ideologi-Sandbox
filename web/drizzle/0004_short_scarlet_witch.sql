@@ -1,0 +1,1 @@
+ALTER TABLE "supported_tokens" ALTER COLUMN "logo" DROP NOT NULL;

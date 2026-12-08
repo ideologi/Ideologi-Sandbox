@@ -1,0 +1,1 @@
+ALTER TABLE "evaluation_pairs" DROP COLUMN "evaluated_by";

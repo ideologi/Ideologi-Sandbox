@@ -1,0 +1,16 @@
+<svg id="Component_4273_1" data-name="Component 4273 – 1" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <g id="Path_694" data-name="Path 694" fill="#fff" opacity="0">
+    <path d="M 47.5 47.5 L 0.5 47.5 L 0.5 0.5 L 47.5 0.5 L 47.5 47.5 Z" stroke="none"/>
+    <path d="M 1 1 L 1 47 L 47 47 L 47 1 L 1 1 M 0 0 L 48 0 L 48 48 L 0 48 L 0 0 Z" stroke="none" fill="#707070"/>
+  </g>
+  <g id="Group_2659" data-name="Group 2659" transform="translate(1 12)">
+    <g id="Group_3925" data-name="Group 3925" transform="translate(0 2)">
+      <path id="Path_695" data-name="Path 695" d="M26.834,6.62c-.827-.9-1.934.252-1.934.252L21.839,9.74A2.035,2.035,0,0,1,18.823,9.7a1.837,1.837,0,0,1,.216-2.91l4.694-4.632A4.041,4.041,0,0,1,27.153.75H44.773V13.5H37.828a2.632,2.632,0,0,0-2.28,1.218" transform="translate(1.419 0.042)" fill="none" stroke="#2b2d2f" stroke-miterlimit="10" stroke-width="1.5"/>
+      <path id="Path_696" data-name="Path 696" d="M20.286.822c-1.216-.011-1.413,0-1.413,0H.75V13.679H12.437" transform="translate(0.059 0.045)" fill="none" stroke="#2b2d2f" stroke-linecap="square" stroke-miterlimit="10" stroke-width="1.5"/>
+      <path id="Path_697" data-name="Path 697" d="M26.206,6.314l10.419,9.915a1.94,1.94,0,0,1,.04,2.783,2.043,2.043,0,0,1-2.844.039l-3.053-2.907" transform="translate(2.047 0.348)" fill="none" stroke="#2b2d2f" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.5"/>
+      <path id="Path_698" data-name="Path 698" d="M30.768,15.712a1.939,1.939,0,0,1,.04,2.783,2.042,2.042,0,0,1-2.844.038l-2.849-2.712" transform="translate(1.962 0.866)" fill="none" stroke="#2b2d2f" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.5"/>
+      <path id="Path_699" data-name="Path 699" d="M25.585,15.712a1.939,1.939,0,0,1,.041,2.783,2.042,2.042,0,0,1-2.844.038l-2.3-2.187" transform="translate(1.6 0.866)" fill="none" stroke="#2b2d2f" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.5"/>
+      <path id="Path_700" data-name="Path 700" d="M20.781,16.017a1.939,1.939,0,0,1,.04,2.783,2.042,2.042,0,0,1-2.844.038l-9.1-8.667" transform="translate(0.693 0.56)" fill="none" stroke="#2b2d2f" stroke-linecap="square" stroke-miterlimit="10" stroke-width="1.5"/>
+    </g>
+  </g>
+</svg>

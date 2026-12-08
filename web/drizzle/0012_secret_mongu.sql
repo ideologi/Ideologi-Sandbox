@@ -1,0 +1,1 @@
+ALTER TABLE "notifications" ADD CONSTRAINT "unique_notification" UNIQUE("user_id","message","href","type");

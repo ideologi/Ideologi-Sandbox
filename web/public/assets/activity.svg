@@ -1,0 +1,18 @@
+<svg id="Component_4269_1" data-name="Component 4269 – 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_1466" data-name="Rectangle 1466" width="41" height="43.792" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+    </clipPath>
+  </defs>
+  <g id="Rectangle_1471" data-name="Rectangle 1471" fill="#fff" stroke="#707070" stroke-width="1" opacity="0">
+    <rect width="48" height="48" stroke="none"/>
+    <rect x="0.5" y="0.5" width="47" height="47" fill="none"/>
+  </g>
+  <g id="Group_2649" data-name="Group 2649" transform="translate(3.5 4.208)">
+    <g id="Group_2648" data-name="Group 2648" transform="translate(0 0)" clip-path="url(#clip-path)">
+      <path id="Path_676" data-name="Path 676" d="M24.38,7.606l4.2,2.751,3.21,7.082,6.355,1.037s1.3.237,1.3.894c0,.766-1.325.9-1.325.9l-7.788.742a2.2,2.2,0,0,1-1.984-1.229c-.467-1.229-1.867-4.038-1.867-4.038l-4.2,7.082,6.36,4.506a2.079,2.079,0,0,1,.584,2.576c-.759,1.58-5.7,10.1-5.7,10.1s-1.561,2.711-2.585,2.426c-1.282-.358-.394-2.512-.394-2.512l3.429-9.954-7.7-5.15S13.674,22.991,15,20.508s6.1-9.4,6.1-9.4l-4.038-1.035-6.9,3.34s-1.363.56-1.708.088c-.44-.6.746-1.631.746-1.631l6.535-5.64a3.531,3.531,0,0,1,1.739-.148C18.361,6.26,24.38,7.606,24.38,7.606Z" transform="translate(0.839 0.625)" fill="none" stroke="#292929" stroke-miterlimit="10" stroke-width="1.4"/>
+      <path id="Path_677" data-name="Path 677" d="M13.916,22.953l-2.323,3.3L2.86,27.364s-2.21.2-2.21,1.141c0,1.1,2.092,1.216,2.092,1.216l9.7,1.23a3.17,3.17,0,0,0,2.478-1.01c.929-1.126,2.438-3.534,2.438-3.534" transform="translate(0.065 2.377)" fill="none" stroke="#292929" stroke-miterlimit="10" stroke-width="1.3"/>
+      <ellipse id="Ellipse_301" data-name="Ellipse 301" cx="3.857" cy="3.868" rx="3.857" ry="3.868" transform="translate(27.358 0.717)" fill="none" stroke="#292929" stroke-miterlimit="10" stroke-width="1.4"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "ideologi-sandbox-contracts",
+  "version": "1.0.0",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "dependencies": {
+    "@openzeppelin/upgrades-core": "1.42.2",
+    "ethereumjs-abi": "^0.6.8",
+    "ethers": "5.7.2",
+    "keccak256": "^1.0.6",
+    "merkletreejs": "^0.4.0",
+    "ts-node": "^10.9.2"
+  },
+  "devDependencies": {
+    "@types/ethereumjs-abi": "^0.6.5"
+  }
+}

@@ -1,0 +1,2 @@
+ALTER TABLE "hyperlogue_flags" ADD COLUMN "flagged_insight_id" uuid;--> statement-breakpoint
+ALTER TABLE "hyperlogue_flags" ADD CONSTRAINT "hyperlogue_flags_flagged_insight_id_submissions_id_fk" FOREIGN KEY ("flagged_insight_id") REFERENCES "public"."submissions"("id") ON DELETE cascade ON UPDATE no action;

@@ -1,0 +1,1 @@
+ALTER TABLE "platform_settings" ADD COLUMN "auto_publish_hyperlogue_after_deadline" boolean DEFAULT false;

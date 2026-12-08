@@ -1,0 +1,2 @@
+ALTER TABLE "submissions" ADD CONSTRAINT "unique_submissions_id_hyperlogue_id" UNIQUE("id","hyperlogue_id");--> statement-breakpoint
+ALTER TABLE "hyperlogue_flags" ADD CONSTRAINT "fk_flags_submission_hyperlogue" FOREIGN KEY ("flagged_insight_id","hyperlogue_id") REFERENCES "public"."submissions"("id","hyperlogue_id") ON DELETE no action ON UPDATE no action;
